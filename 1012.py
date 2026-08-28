@@ -1,11 +1,11 @@
 # //////////////////////// 1012
 
-A,B,C = map(float, input().split())
-area_triang = (A * C)/2
-area_circ = (3.14159) * (C**2)
-area_trap = ((A+B) * C)/2
-area_quad = B**2
-area_retang = A*B
+a,b,c = map(float, input().split())
+area_triang = (a * c)/2
+area_circ = (3.14159) * (c**2)
+area_trap = ((a+b) * c)/2
+area_quad = b**2
+area_retang = a*b
 
 print(f"TRIANGULO: {area_triang:.3f}")
 print(f"CIRCULO: {area_circ:.3f}")
